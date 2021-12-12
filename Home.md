@@ -15,7 +15,7 @@
   * 何十問か無料
 * [AWS認定資格対策コース（SAA）1-30（SAA）](https://aws-cloud-tech.com/lessons/1-30（saa）)
   * フリーコース入会で200問無料
-* AWS Certification Official Practice Question Sets (Japanese)
+* [AWS Certification Official Practice Question Sets (Japanese)](https://explore.skillbuilder.aws/learn/course/9159/aws-certification-official-practice-question-sets-japanese)
   * 20問10セットが無料
   * 模擬試験登録手順
     * https://dev.classmethod.jp/articles/aws-exam-free-practice/
